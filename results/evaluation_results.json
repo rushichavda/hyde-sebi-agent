@@ -1,0 +1,196 @@
+{
+  "individual_results": [
+    {
+      "filename": "1757430792935",
+      "strict": {
+        "precision": 0.625,
+        "recall": 0.714,
+        "f1_score": 0.667,
+        "true_positives": 5,
+        "false_positives": 3,
+        "false_negatives": 2,
+        "predicted_count": 8,
+        "ground_truth_count": 7
+      },
+      "fuzzy": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1_score": 0.933,
+        "true_positives": 7,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "predicted_count": 8,
+        "ground_truth_count": 7,
+        "fuzzy_threshold": 0.75
+      },
+      "page_accuracy": {
+        "page_accuracy": 1.0,
+        "correct_pages": 7,
+        "total_matched_refs": 7
+      },
+      "errors": {
+        "matching_artifacts": [
+          {
+            "agent_title": "sub-regulation 7 of regulation 17A of AIF Regulations",
+            "golden_title": "sub-regulation 7 of regulation 17A",
+            "page": 1,
+            "similarity": 1.0
+          },
+          {
+            "agent_title": "Regulations 17A(7) and 36 of AIF Regulations",
+            "golden_title": "Regulations 17A(7) and 36",
+            "page": 3,
+            "similarity": 1.0
+          }
+        ],
+        "true_misses": [],
+        "over_extractions": [
+          "Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 (\u2018AIF Regulations\u2019) (page 1)"
+        ],
+        "summary": {
+          "matching_artifacts": 2,
+          "true_misses": 0,
+          "over_extractions": 1
+        }
+      }
+    },
+    {
+      "filename": "1767785053772",
+      "strict": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "true_positives": 4,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "predicted_count": 4,
+        "ground_truth_count": 4
+      },
+      "fuzzy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "true_positives": 4,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "predicted_count": 4,
+        "ground_truth_count": 4,
+        "fuzzy_threshold": 0.75
+      },
+      "page_accuracy": {
+        "page_accuracy": 1.0,
+        "correct_pages": 4,
+        "total_matched_refs": 4
+      },
+      "errors": {
+        "matching_artifacts": [],
+        "true_misses": [],
+        "over_extractions": [],
+        "summary": {
+          "matching_artifacts": 0,
+          "true_misses": 0,
+          "over_extractions": 0
+        }
+      }
+    },
+    {
+      "filename": "1759232056254",
+      "strict": {
+        "precision": 0.333,
+        "recall": 0.4,
+        "f1_score": 0.364,
+        "true_positives": 2,
+        "false_positives": 4,
+        "false_negatives": 3,
+        "predicted_count": 6,
+        "ground_truth_count": 5
+      },
+      "fuzzy": {
+        "precision": 0.833,
+        "recall": 1.0,
+        "f1_score": 0.909,
+        "true_positives": 5,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "predicted_count": 6,
+        "ground_truth_count": 5,
+        "fuzzy_threshold": 0.75
+      },
+      "page_accuracy": {
+        "page_accuracy": 1.0,
+        "correct_pages": 5,
+        "total_matched_refs": 5
+      },
+      "errors": {
+        "matching_artifacts": [
+          {
+            "agent_title": "SEBI circular dated July 29, 2025",
+            "golden_title": "circular dated July 29, 2025",
+            "page": 1,
+            "similarity": 1.0
+          },
+          {
+            "agent_title": "SEBI circular dated February 04, 2025",
+            "golden_title": "circular dated February 04, 2025",
+            "page": 2,
+            "similarity": 1.0
+          },
+          {
+            "agent_title": "SEBI Circular dated February 04, 2025 on \u2018Safer participation of retail investors in Algorithmic trading\u2019",
+            "golden_title": "SEBI Circular dated February 04, 2025 on 'Safer participation of retail investors in Algorithmic trading'",
+            "page": 1,
+            "similarity": 0.98
+          }
+        ],
+        "true_misses": [],
+        "over_extractions": [
+          "SEBI circular on \u201cSafer participation of retail investors in Algorithmic trading\u201d on February 04, 2025 (page 1)"
+        ],
+        "summary": {
+          "matching_artifacts": 3,
+          "true_misses": 0,
+          "over_extractions": 1
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "circulars_evaluated": 3,
+    "macro_averaged": {
+      "strict": {
+        "precision": 0.653,
+        "recall": 0.705,
+        "f1_score": 0.677
+      },
+      "fuzzy": {
+        "precision": 0.903,
+        "recall": 1.0,
+        "f1_score": 0.947,
+        "page_accuracy": 1.0
+      }
+    },
+    "micro_averaged": {
+      "strict": {
+        "precision": 0.611,
+        "recall": 0.688,
+        "f1_score": 0.647,
+        "true_positives": 11,
+        "false_positives": 7,
+        "false_negatives": 5
+      },
+      "fuzzy": {
+        "precision": 0.889,
+        "recall": 1.0,
+        "f1_score": 0.941,
+        "true_positives": 16,
+        "false_positives": 2,
+        "false_negatives": 0
+      }
+    },
+    "error_breakdown": {
+      "matching_artifacts": 5,
+      "true_misses": 0,
+      "over_extractions": 2
+    }
+  }
+}

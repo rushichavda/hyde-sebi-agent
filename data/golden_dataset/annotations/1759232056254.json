@@ -1,0 +1,34 @@
+{
+  "filename": "1759232056254.pdf",
+  "total_pages": 3,
+  "annotated_by": "Manual Review",
+  "annotated_date": "2026-02-22",
+  "description": "Extension of timeline for implementation of SEBI Circular dated February 04, 2025 on Safer participation of retail investors in Algorithmic trading",
+  "references": [
+    {
+      "reference_type": "circular",
+      "title": "SEBI Circular dated February 04, 2025 on 'Safer participation of retail investors in Algorithmic trading'",
+      "page_number": 1
+    },
+    {
+      "reference_type": "circular",
+      "title": "circular dated July 29, 2025",
+      "page_number": 1
+    },
+    {
+      "reference_type": "circular",
+      "title": "circular dated February 04, 2025",
+      "page_number": 2
+    },
+    {
+      "reference_type": "act",
+      "title": "Section 11(1) of Chapter IV of the Securities and Exchange Board of India Act, 1992",
+      "page_number": 3
+    },
+    {
+      "reference_type": "section",
+      "title": "Section 30 of the Securities and Exchange Board of India (Stock Brokers) Regulations, 1992",
+      "page_number": 3
+    }
+  ]
+}

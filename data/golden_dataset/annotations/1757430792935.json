@@ -1,0 +1,44 @@
+{
+  "filename": "1757430792935.pdf",
+  "total_pages": 3,
+  "annotated_by": "Manual Review",
+  "annotated_date": "2026-02-19",
+  "description": "Framework for AIFs to make co-investment within the AIF structure under SEBI (Alternative Investment Funds) Regulations, 2012",
+  "references": [
+    {
+      "reference_type": "regulation",
+      "title": "SEBI (Alternative Investment Funds) Regulations, 2012",
+      "page_number": 1
+    },
+    {
+      "reference_type": "regulation",
+      "title": "SEBI (Portfolio Managers) Regulations, 2020",
+      "page_number": 1
+    },
+    {
+      "reference_type": "section",
+      "title": "sub-regulation 7 of regulation 17A",
+      "page_number": 1
+    },
+    {
+      "reference_type": "section",
+      "title": "regulation 17(A)(2)",
+      "page_number": 1
+    },
+    {
+      "reference_type": "master_circular",
+      "title": "Chapter 15 of Master Circular for AIFs",
+      "page_number": 3
+    },
+    {
+      "reference_type": "act",
+      "title": "Section 11(1) of the Securities and Exchange Board of India Act, 1992",
+      "page_number": 3
+    },
+    {
+      "reference_type": "section",
+      "title": "Regulations 17A(7) and 36",
+      "page_number": 3
+    }
+  ]
+}
